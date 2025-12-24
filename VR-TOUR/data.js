@@ -1,8 +1,8 @@
 var APP_DATA = {
   "scenes": [
     {
-      "id": "0-entrance-view-a",
-      "name": "Entrance View A",
+      "id": "0-reception-area",
+      "name": "Reception Area",
       "levels": [
         {
           "tileSize": 256,
@@ -32,8 +32,8 @@ var APP_DATA = {
       "infoHotspots": []
     },
     {
-      "id": "1-office-view-a",
-      "name": "Office View A",
+      "id": "1-waiting-area-view-a",
+      "name": "Waiting Area View A",
       "levels": [
         {
           "tileSize": 256,
@@ -63,8 +63,8 @@ var APP_DATA = {
       "infoHotspots": []
     },
     {
-      "id": "2-office-view-b",
-      "name": "Office View B",
+      "id": "2-waiting-area-view-b",
+      "name": "Waiting Area View B",
       "levels": [
         {
           "tileSize": 256,
@@ -156,8 +156,8 @@ var APP_DATA = {
       "infoHotspots": []
     },
     {
-      "id": "5-meeting-room-a",
-      "name": "Meeting Room A",
+      "id": "5-meeting-room-view-a",
+      "name": "Meeting Room View A",
       "levels": [
         {
           "tileSize": 256,
@@ -187,8 +187,8 @@ var APP_DATA = {
       "infoHotspots": []
     },
     {
-      "id": "6-meeting-room-b",
-      "name": "Meeting Room B",
+      "id": "6-meeting-room-view-b",
+      "name": "Meeting Room View B",
       "levels": [
         {
           "tileSize": 256,
